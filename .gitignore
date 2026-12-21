@@ -1,0 +1,33 @@
+# Gradle / Kotlin
+.gradle/
+.kotlin/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local machine: sdk.dir, signing keys, credentials
+local.properties
+*.keystore
+*.jks
+secrets.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Kotlin/Native, Xcode
+.konan/
+xcuserdata/
+DerivedData/
+*.xcuserstate
+**/xcshareddata/WorkspaceSettings.xcsettings
+sample/iosApp/Frameworks/
+
+# OS
+.DS_Store
+Thumbs.db
